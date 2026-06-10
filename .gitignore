@@ -1,0 +1,5 @@
+static/results/
+*.mp4
+*.zip
+*.jpg
+*.onnx
